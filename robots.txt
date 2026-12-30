@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /v1/
+Disallow: /graphql
+Disallow: /auth/
+
+Sitemap: https://api.rgnlabs.in/sitemap.xml
